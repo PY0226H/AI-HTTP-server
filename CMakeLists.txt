@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+project(MultiApps)
+
+# 默认只构建 AI Apps
+message(STATUS "Building AI Apps ...")
+include(${CMAKE_SOURCE_DIR}/AIAppsCMakeLists.txt)
